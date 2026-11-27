@@ -1,10 +1,12 @@
 # DeepSeek peak pricing
 
-DeepSeek's API costs double on weekdays between 01:00–04:00 and 06:00–10:00 UTC, and half at every other hour, at weekends and on Chinese public holidays. This plugin puts that state in the composer, next to the model picker, for the model the agent actually runs.
+DeepSeek doubles its API prices on weekdays from 01:00 to 04:00 and from 06:00 to 10:00 UTC, and charges half at every other hour, at weekends and on Chinese public holidays. This plugin shows that state in the composer of an agent: a red chip `peak ×2 · 38 min` while rates are doubled, a green `off-peak ½` while they are halved. Agents that do not run a DeepSeek model show no chip.
 
-The chip is red (`peak ×2 · 38 min`) while the rate is doubled, and green (`off-peak ½`) while it is halved. Tap it for the current window, its end in UTC, and the per-million-token prices of that model. Nothing is shown for agents that do not run a DeepSeek model, and nothing is sent anywhere: the plugin only reads the clock and the agent's model id.
+The chip reads the clock and the model and provider id of the agent. Tapping it opens the current window, its end in UTC, and the USD prices per million tokens for that model. Windows and holidays are compiled in, from the DeepSeek price page and the State Council holiday notices.
 
-## Settings
+## Setup
+
+Requires Paseo 0.18.0 or later. There is nothing to configure: no account, token or external tool. The chip appears next to the model picker by itself once an agent runs a DeepSeek model.
 
 Settings → Plugins → DeepSeek peak pricing:
 
@@ -12,8 +14,9 @@ Settings → Plugins → DeepSeek peak pricing:
 - **Always, red or green**: also shows the off-peak state and the next peak start.
 - **Off**: no chip.
 
-## Limits
+## Data and limits
 
-Paseo plugins cannot hold back a send, so this plugin reports prices and does not confirm anything before a prompt goes out. The Pi extension `pi-deepseek-peak` does that gate inside Pi, where the request is actually made.
-
-Hours and holidays are compiled in, from the DeepSeek pricing page and the State Council holiday notices for 2026 and 2027. DeepSeek has changed its windows before; a future change needs a plugin update, and 2028 holidays are missing until that notice is out (around November 2027). During unlisted holiday days the chip shows peak, which is wrong but harmless.
+- The plugin reads only the clock and the model id of the agent. It reads no files, opens no network connection, and uses no key.
+- Paseo plugins cannot hold back a send, so the chip reports prices and does not confirm anything before a prompt goes out.
+- Windows and holidays are compiled in. DeepSeek has changed its windows before, and a change needs a plugin update. The 2028 holidays are missing until the State Council notice appears, usually around November 2027; until then the chip follows the weekday window on those days, which can be wrong.
+- The price table covers `deepseek-flash` and `deepseek-v4-pro`. Other DeepSeek model ids get the window and its end without the prices.
