@@ -1,0 +1,9 @@
+{
+  "id": "paseo-deepseek-peak",
+  "name": "DeepSeek peak pricing",
+  "description": "Shows in the composer whether DeepSeek bills peak or off-peak rates right now, for the model the agent runs.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.18.0"
+  }
+}
