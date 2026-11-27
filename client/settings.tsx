@@ -51,9 +51,9 @@ export function PeakSettings({ theme, layout }: PluginSurfaceProps) {
 					Chinese public holidays are off-peak all day, at half price.
 				</Text>
 				<Text style={styles.body}>
-					The chip only reports that state for the model the agent runs. Paseo plugins cannot hold back a send,
-					so there is no confirmation here; the Pi extension on this machine asks before it sends a DeepSeek
-					prompt inside a peak window. Nothing is sent to DeepSeek by this plugin, and no key is read.
+					The chip only reports that state for the model the agent runs. Paseo plugins cannot hold back a
+					send, so there is no confirmation here. Nothing is sent to DeepSeek by this plugin, and no key is
+					read.
 				</Text>
 				<ExternalLink href={PRICING_URL}>DeepSeek pricing page</ExternalLink>
 			</SettingsSection>

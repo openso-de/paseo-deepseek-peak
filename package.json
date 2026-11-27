@@ -1,6 +1,6 @@
 {
   "name": "paseo-deepseek-peak",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Paseo composer chip that shows whether DeepSeek is billing peak or off-peak rates right now",
   "license": "MIT",
   "keywords": ["paseo-plugin", "deepseek", "pricing"],

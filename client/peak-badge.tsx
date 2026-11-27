@@ -122,9 +122,8 @@ export function PeakBadge({ theme }: PluginHostProps) {
 					)}
 
 					<Text style={styles.muted}>
-						Weekends and Chinese public holidays are off-peak all day. This chip only reports prices: Paseo
-						plugins cannot hold back a send. The Pi extension on this machine asks before it sends a DeepSeek
-						prompt inside a peak window.
+						Weekends and Chinese public holidays are off-peak all day. This chip only reports prices:
+						Paseo plugins cannot hold back a send.
 					</Text>
 
 					<ExternalLink href={PRICING_URL}>DeepSeek pricing page</ExternalLink>
