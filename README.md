@@ -11,7 +11,7 @@ DeepSeek doubles its API prices on weekdays 01:00–04:00 and 06:00–10:00 UTC,
 Requires Paseo 0.18 or later.
 
 ```bash
-paseo plugin install git:https://github.com/openso-de/paseo-deepseek-peak.git@v0.1.2
+paseo plugin install git:https://github.com/openso-de/paseo-deepseek-peak.git@v0.1.3
 ```
 
 Once the plugin is listed in the registry, `paseo plugin add openso-de/paseo-deepseek-peak` works as well.
