@@ -1,0 +1,15 @@
+name: CI
+
+on: [push]
+
+jobs:
+  typecheck:
+    runs-on: docker
+    steps:
+      # No actions/checkout: the runner advertises the instance as http://forgejo:3000,
+      # which the job container cannot reach.
+      # shortcut: plain clone over the public URL, so no pull_request trigger and no fork support.
+      - run: |
+          git clone --depth 1 --branch "$GITHUB_REF_NAME" "https://git.openso.de/$GITHUB_REPOSITORY.git" .
+          npm ci
+          npm run typecheck
