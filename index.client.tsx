@@ -1,5 +1,6 @@
 import type { PluginClientContext } from "@getpaseo/plugin/client";
 import { PeakBadge } from "./client/peak-badge";
+import { contributePeakPills } from "./client/peak-pills";
 import { PeakSettings } from "./client/settings";
 
 export default function contribute(client: PluginClientContext) {
@@ -10,5 +11,5 @@ export default function contribute(client: PluginClientContext) {
 		icon: "Gauge",
 		Component: PeakSettings,
 	});
-	return () => {};
+	return contributePeakPills(client);
 }

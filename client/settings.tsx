@@ -32,7 +32,7 @@ export function PeakSettings({ theme, layout }: PluginSurfaceProps) {
 				<SettingsCard>
 					<SettingsSelect
 						label="Show the price chip"
-						hint="The chip sits next to the model picker and shows the current DeepSeek rate window."
+						hint="The chip sits above the composer and shows the current DeepSeek rate window."
 						value={mode}
 						options={OPTIONS}
 						disabled={settings.status !== "ready" || settings.saving}
